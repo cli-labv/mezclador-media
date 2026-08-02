@@ -1,0 +1,4 @@
+# Dependencias de terceros del menú interactivo.
+# Se instalan SOLO dentro del venv interno del proyecto (ver start.sh):
+# no se toca el Python del sistema.
+simple-term-menu==1.6.6

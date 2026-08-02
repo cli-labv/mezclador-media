@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Entorno aislado interno del proyecto (venv) + cache de pip — NUNCA subir.
+.venv/
+.cache/
+
+# Metadatos de Windows (descargas desde navegador, etc.)
+*.Zone.Identifier
+
+# Carpetas de ENTRADA del usuario (imagen + música) — nunca subir su contenido.
+# Se conservan las carpetas vacías con .gitkeep para mantener la estructura.
+input/imagenes/*
+!input/imagenes/.gitkeep
+input/musicas/*
+!input/musicas/.gitkeep
+
+# Carpetas de SALIDA generadas (subcarpetas con archivos movidos) — nunca subir.
+output/*
+!output/.gitkeep
